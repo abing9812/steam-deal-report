@@ -1,0 +1,26 @@
+# 私人金鑰與個人設定（不要上傳）
+itad_key.txt
+settings.json
+.env
+
+# 每次執行產生的資料
+output/
+logs/
+cache/
+episodes/
+
+# Python 暫存檔
+__pycache__/
+*.pyc
+
+# 個人的 Claude Code 設定
+.claude/
+
+# 早期測試留下的資料
+cs.json
+
+# 只在本機使用、不公開的程式（做影片、舊的快取）
+prepare_episode.py
+render_episode.py
+video_cards.py
+review_cache.py
