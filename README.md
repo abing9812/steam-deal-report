@@ -27,8 +27,8 @@
 **1. 下載並安裝套件**
 
 ```powershell
-git clone <這個專案的網址>
-cd <專案資料夾>
+git clone https://github.com/abing9812/steam-deal-report.git
+cd steam-deal-report
 pip install -r requirements.txt
 ```
 
